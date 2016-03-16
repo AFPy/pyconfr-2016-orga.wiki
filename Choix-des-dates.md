@@ -13,6 +13,11 @@ Cette année, nous prévoyons de faire une PyConFR avec les sprints le Jeudi/Ven
 
 Faut-il se préoccuper des vacances scolaires?
 
+Le président: Plus tôt c'est mieux, il fait nuit moins tard.
+Le président: Si on peut éviter la Toussaint, les gens aimes se retrouver en famille.
+Le président: Mais le critère numéro 1 c'est la disponibilité des salles.
+
+
 ### Dates des précédentes éditions
 
 - 17 au 20 Octobre 2015 à Pau
