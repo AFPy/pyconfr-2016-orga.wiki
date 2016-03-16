@@ -1,13 +1,13 @@
 Un des points clés de la réussite de PyConFR c'est la captation vidéo.
 
-- Une entreprise sur Rennes s'occupe de ça. (Nom en cours de récupération...)
-- Historiquement nous avons également eu des partenariats avec Ubicast dont les fondateurs font partie de l'AFPy.
+- Une entreprise sur Rennes, [Veo-Labs](http://www.veo-labs.com/), s'occupe de faire des boitiers pour ce genre de prise de vues.
+- Historiquement nous avons également eu des partenariats avec [Ubicast](https://www.ubicast.eu/fr/) dont les fondateurs font partie de l'AFPy.
 
 # Ubicast
 
 **Status :** Prise de contact avec Damien Boucard par Rémy
 
-# (Nom en cours de récupération...)
+# Véo-Lab
 
 L'entreprise pourrait fournir des boitiers avec une entrée ordinateur et une entrée caméra qui permet ensuite de préparer un flux vidéo pour le web avec la vidéo en HD et des screenshots des slides synchronisés avec la vidéo.
 
