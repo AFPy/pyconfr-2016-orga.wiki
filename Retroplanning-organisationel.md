@@ -1,5 +1,3 @@
-# Retroplaning
-
 ## 6 mois avant
 
 - [ ] Visite des lieux
