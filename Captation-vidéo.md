@@ -5,13 +5,13 @@ Un des points clés de la réussite de PyConFR c'est la captation vidéo.
 
 # Ubicast
 
-**Status :** Prise de contact avec Damien Boucard par Rémy
+**Status :** Contact pris avec Damien Boucard par Rémy, il revient rapidement vers nous.
 
 # Véo-Lab
 
 L'entreprise pourrait fournir des boitiers avec une entrée ordinateur et une entrée caméra qui permet ensuite de préparer un flux vidéo pour le web avec la vidéo en HD et des screenshots des slides synchronisés avec la vidéo.
 
-**Status :** Prise de contact initiée par Alexis et Frédéric.
+**Status :** Prise de contact initiée par Alexis et Frédéric, on en discute mercredi 23 mars.
 
 
 # Autres entreprises de captation vidéo sur Rennes
