@@ -20,3 +20,5 @@ L'entreprise pourrait fournir des boitiers avec une entrée ordinateur et une en
 - [Haiku Prod](http://www.haikuprod.fr)
 - [Caméléon Production](http://www.cameleon-production.com/)
 - [CLAP IMAGE](http://www.clapimage.fr)
+- Proposer à une école vidéo (ESIA) d'en 
+- Les écoles et fac ont un service vidéo :)
