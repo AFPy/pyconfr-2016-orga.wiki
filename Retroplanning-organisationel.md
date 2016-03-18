@@ -66,8 +66,8 @@
 ## Samedi
 
 - [ ] Poser l'affichage sur les salles (code of conduct, programme, ne pas manger)
-- [ ] Aller chercher les petits déjeuners (croissant / chocolatine)
+- [ ] Aller chercher les petits déjeuners (croissant / pain au chocolat)
 
 ## Dimanche
 
-- [ ] Aller chercher les petits déjeuners (croissant / chocolatine)
+- [ ] Aller chercher les petits déjeuners (croissant / pain au chocolat)
