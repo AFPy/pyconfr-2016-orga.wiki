@@ -1,5 +1,9 @@
 # Choix de la date
 
+## PyConFR 2016 aura lieu à Télécom Bretagne du 13 au 16 octobre 2016
+
+— Pour référence la discussion:
+
 Ces dernières années la PyConFR a eu lieu en Septembre - Octobre.
 
 Cette année, nous prévoyons de faire une PyConFR avec les sprints le Jeudi/Vendredi et les conférences le Samedi/Dimanche.
