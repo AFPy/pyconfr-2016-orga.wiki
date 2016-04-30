@@ -2,35 +2,32 @@ Nous souhaitons faciliter la restauration le jour de l'évènement.
 
 Merci d'ajouter vos idées pour les jours suivants
 
-# Jeudi
+# Jeudi et Vendredi
 
-- Repas cuisiné par une association locale.
-- Pizza
-- Sushis
+Nous avons eu une proposition de plateaux wagaya au tarif de 10€ par plateau: http://www.wagaya.fr/ jusqu'à 150 personnes.
 
-# Vendredi
+- Proposition de menu du jeudi: Porc caramélisé fondant avec du riz et moelleux au chocolat
+- Proposition de menu du vendredi: Plat traditionnel Japonais: Curry de légume et viande sur du riz et un petit gateau au yuzu 
 
-- Repas cuisiné par une association locale.
-- Pizza
-- Sushis
+Alternative vegan: un cake équilibré plein de saveurs aux légumes, salade et pommes fuji  (8€)
 
 # Samedi
 
-- Repas cuisiné par une association locale.
-- Sandwichs
+Environ 300 personnes - 3 camions soit 100 personnes par camion.
+
 - Food trucks
-  - Pizza
-  - Crèpes
-  - Burgers
+  - Pizza: Pizza Yoyo - 06 07 78 45 32 - 1/2 pizza pour 5€
+  - Crèpes: Le Comptoir du Blé - 06 13 87 21 38 - yohan.labelle@laposte.net - Formule Crêpe/dessert et boisson pour 6€/7€
+  - Burgers: Camion La Gamelle — 06 78 85 70 37 — http://lagamelle35.fr/
+
+Note la plupart des camions peuvent servir plus de 100 personnes, donc si on a moins de 210 personnes il ne faut que 2 camions.
 
 # Dimanche
 
-- Sandwichs (Boulangerie Augustin / Boulangerie du pain et des saveurs)
 - Food trucks
-  - Pizza
-  - Crèpes
-  - Burgers
-
+  - Pizza: Pizza Yoyo - 06 07 78 45 32 - 1/2 pizza pour 5€
+  - Crèpes: Le Comptoir du Blé - 06 13 87 21 38 - yohan.labelle@laposte.net - Formule Crêpe/dessert et boisson pour 6€/7€
+  - Burgers: Camion La Gamelle — 06 78 85 70 37 — http://lagamelle35.fr/
 
 # Évènements le Samedi soir
 
