@@ -33,4 +33,10 @@ Note la plupart des camions peuvent servir plus de 100 personnes, donc si on a m
 
 Pour le samedi soir, on choisit de reserver une 12aine de restos, et préparer un tableau et des crayons à mettre dans le hall central.
 
-# Évènements le Dimanche soir
+- Ker Soazig (Creperie) CDG
+- Le Del Arte (Pizzeria) CDG
+- Le Q de poule (rotisserie) — entre TNB et république
+- "A table" en breton (Creperie), rue vasselot
+- La sarrazine (Creperie) rue st georges
+- La casa pepe (Pizzeria) rue st georges
+- Le café des bains (cuisine classique, française pas trop tradi) rue st george
