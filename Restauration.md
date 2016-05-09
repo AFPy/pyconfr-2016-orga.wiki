@@ -2,7 +2,7 @@ Nous souhaitons faciliter la restauration le jour de l'évènement.
 
 Merci d'ajouter vos idées pour les jours suivants
 
-# Jeudi et Vendredi
+# Jeudi midi et Vendredi midi (sprints)
 
 Nous avons eu une proposition de plateaux wagaya au tarif de 10€ par plateau: http://www.wagaya.fr/ jusqu'à 150 personnes.
 
@@ -11,7 +11,7 @@ Nous avons eu une proposition de plateaux wagaya au tarif de 10€ par plateau: 
 
 Alternative vegan: un cake équilibré plein de saveurs aux légumes, salade et pommes fuji  (8€)
 
-# Samedi
+# Samedi midi
 
 Environ 300 personnes - 3 camions soit 100 personnes par camion.
 
@@ -22,7 +22,7 @@ Environ 300 personnes - 3 camions soit 100 personnes par camion.
 
 Note la plupart des camions peuvent servir plus de 100 personnes, donc si on a moins de 210 personnes il ne faut que 2 camions.
 
-# Dimanche
+# Dimanche midi
 
 - Food trucks
   - Pizza: Pizza Yoyo - 06 07 78 45 32 - 1/2 pizza pour 5€
@@ -30,5 +30,7 @@ Note la plupart des camions peuvent servir plus de 100 personnes, donc si on a m
   - Burgers: Camion La Gamelle — 06 78 85 70 37 — http://lagamelle35.fr/
 
 # Évènements le Samedi soir
+
+Pour le samedi soir, on choisit de reserver une 12aine de restos, et préparer un tableau et des crayons à mettre dans le hall central.
 
 # Évènements le Dimanche soir
