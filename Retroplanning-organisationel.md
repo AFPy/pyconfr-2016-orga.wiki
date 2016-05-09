@@ -3,6 +3,8 @@
 - [x] Visite des lieux
 - [x] Choix des lieux
 - [x] Choix de la date
+- [ ] Point śecu
+- [ ] Captation vidéo
 - [ ] Logo
 - [ ] Mettre à jour le site de PyCon-fr
 - [ ] Préparer affiche
