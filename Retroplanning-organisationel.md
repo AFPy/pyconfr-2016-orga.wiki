@@ -17,9 +17,9 @@
   - [x] Recopier la page descriptive de ce que ça apporte d'etre sponsor [Yann]
   - [x] Ajouter une page restauration sur le site (avec une carte) [Yann]
 - [ ] Préparer affiche
-  - [ ] Demander à Kozea si ils sont OK pour la faire en mme temps que le design du site [Rémy + Alex relance pour affiche]
+  - [x] Demander à Kozea si ils sont OK pour la faire en mme temps que le design du site [Rémy + Alex relance pour affiche]
   - Date, Lieu, PyconFR + tagline "Rencontre python francophones", logo, Site Web
-- [ ] Préparer le dossier de sponsoring [Demander à Arthur, Rémy]
+- [x] Préparer le dossier de sponsoring [Demander à Arthur, Rémy]
 - [ ] Avoir l'équipe d'orga qui relise et valide le contenu du site
 - [ ] Publier le site le 27 Mai
 - [ ] Restauration des midis pour les jeudi, vendredi, samedi et dimanche (choisir les food trucks)
@@ -27,16 +27,17 @@
 
 ## Début Juin
 
-- [ ] Mettre en ligne le site de PyCon-fr
-- [ ] Appel à sponsors
+- [ ] Écrire un texte de présentation commun [Alexis, Mat]
+- [ ] Mettre en ligne le site de PyCon-fr [Rémy]
+- [ ] Appel à sponsors (ou pas ?)
 - [ ] Appel à contribution (équipe orga locale) a envoyer aux écoles
+- [ ] Appel à proposition de présentations et ateliers
 - [ ] Communication locales (presse / écoles / fablab / french tech / gulliver)
 - [ ] Communication nationale (twitter / linuxfr / linuxmag / ML afpy / Agenda du libre / PING / reseau fablab)
-- [ ] Appel à proposition de présentations et ateliers
 
 ## 4 mois avant (Sur le mois de Juin)
 
-- [ ] Faire une liste de toutes les choses qu'on veut avoir le jour J et déterminer la taille et le nombre d'équipes
+- [ ] Determiner les équipes utiles
 - [ ] Statuer sur les goodies (idées: tshirt et sacs en tissus)
 - [ ] Prendre RDV avec les asso locales d'étudiants
 - [ ] Trouver un partenariat pour la captation vidéo des 3 salles
