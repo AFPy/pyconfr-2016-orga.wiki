@@ -10,12 +10,12 @@
 - [ ] Captation vidéo + Demande si il faut du temps avant [Alex demande à Serge sans paille]
 - [ ] Logo + Charte graphique affiche et site [Rémy]
 - [ ] Mettre à jour le site de PyCon-fr
-  - [ ] Mettre à jour la carte avec les hotels et bars / restos / ligne C4 [Yann]
-  - [ ] Recopier le CoC et le mettre sur une page pelican [Pierre]
+  - [x] Mettre à jour la carte avec les hotels et bars / restos / ligne C4 [Yann]
+  - [x] Recopier le CoC et le mettre sur une page pelican [Pierre]
   - [ ] Ajouter un bouton pour les pré-inscriptions (demander la taille de tshirt) [Alex]
   - [ ] Ajouter la gestion des sponsors [Alex]
-  - [ ] Recopier la page descriptive de ce que ça apporte d'etre sponsor [Yann]
-  - [ ] Ajouter une page restauration sur le site (avec une carte) [Yann]
+  - [x] Recopier la page descriptive de ce que ça apporte d'etre sponsor [Yann]
+  - [x] Ajouter une page restauration sur le site (avec une carte) [Yann]
 - [ ] Préparer affiche
   - [ ] Demander à Kozea si ils sont OK pour la faire en mme temps que le design du site [Rémy + Alex relance pour affiche]
   - Date, Lieu, PyconFR + tagline "Rencontre python francophones", logo, Site Web
