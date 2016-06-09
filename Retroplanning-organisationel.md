@@ -7,33 +7,33 @@
 
 ## 5 mois avant (Sur le mois de Mai)
 
-- [ ] Captation vidéo + Demande si il faut du temps avant [Alex demande à Serge sans paille]
-- [ ] Logo + Charte graphique affiche et site [Rémy]
-- [ ] Mettre à jour le site de PyCon-fr
+- [x] Logo + Charte graphique affiche et site [Rémy]
+- [x] Mettre à jour le site de PyCon-fr
   - [x] Mettre à jour la carte avec les hotels et bars / restos / ligne C4 [Yann]
   - [x] Recopier le CoC et le mettre sur une page pelican [Pierre]
-  - [ ] Ajouter un bouton pour les pré-inscriptions (demander la taille de tshirt) [Alex]
-  - [ ] Ajouter la gestion des sponsors [Alex]
   - [x] Recopier la page descriptive de ce que ça apporte d'etre sponsor [Yann]
   - [x] Ajouter une page restauration sur le site (avec une carte) [Yann]
-- [ ] Préparer affiche
   - [x] Demander à Kozea si ils sont OK pour la faire en mme temps que le design du site [Rémy + Alex relance pour affiche]
   - Date, Lieu, PyconFR + tagline "Rencontre python francophones", logo, Site Web
 - [x] Préparer le dossier de sponsoring [Demander à Arthur, Rémy]
-- [ ] Avoir l'équipe d'orga qui relise et valide le contenu du site
-- [ ] Publier le site le 27 Mai
-- [ ] Restauration des midis pour les jeudi, vendredi, samedi et dimanche (choisir les food trucks)
-- [ ] Trouver les restaurants jeudi, vendredi et samedi du soir
+- [x] Avoir l'équipe d'orga qui relise et valide le contenu du site
+- [x] Restauration des midis pour les jeudi, vendredi, samedi et dimanche (choisir les food trucks)
 
 ## Début Juin
 
-- [ ] Écrire un texte de présentation commun [Alexis, Mat]
-- [ ] Mettre en ligne le site de PyCon-fr [Rémy]
-- [ ] Appel à sponsors (ou pas ?)
+- [-] Devis gardiennage [Alex]
+- [-] Publier le site le 10 juin [Yann et Rémy]
+- [-] Écrire un texte de présentation commun [en review sur la liste]
+- [-] Appel à proposition de présentations et ateliers
+- [-] Ajouter un bouton pour les pré-inscriptions (demander la taille de tshirt) [Alex]
+- [-] Appel à sponsors (ou pas ?)
 - [ ] Appel à contribution (équipe orga locale) a envoyer aux écoles
-- [ ] Appel à proposition de présentations et ateliers
 - [ ] Communication locales (presse / écoles / fablab / french tech / gulliver)
 - [ ] Communication nationale (twitter / linuxfr / linuxmag / ML afpy / Agenda du libre / PING / reseau fablab)
+- [ ] Trouver les restaurants jeudi, vendredi et samedi du soir
+- [ ] Préparer affiche
+- [-] Captation vidéo voir avec l'asso des Telecom Bretagne [Alex]
+
 
 ## 4 mois avant (Sur le mois de Juin)
 
