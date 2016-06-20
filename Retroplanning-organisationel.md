@@ -21,18 +21,18 @@
 
 ## Début Juin
 
-- [-] Devis gardiennage [Alex]
-- [-] Publier le site le 10 juin [Yann et Rémy]
-- [-] Écrire un texte de présentation commun [en review sur la liste]
-- [-] Appel à proposition de présentations et ateliers
-- [-] Ajouter un bouton pour les pré-inscriptions (demander la taille de tshirt) [Alex]
-- [-] Appel à sponsors (ou pas ?)
-- [ ] Appel à contribution (équipe orga locale) a envoyer aux écoles
+- [ ] Devis gardiennage [Alex]
+- [x] Publier le site le 10 juin [Yann et Rémy]
+- [x] Écrire un texte de présentation commun [en review sur la liste]
+- [x] Appel à proposition de présentations et ateliers
+- [x] Ajouter un bouton pour les pré-inscriptions (demander la taille de tshirt) [Alex]
+- [ ] Appel à sponsors (ou pas ?)
+- [x] Appel à contribution (équipe orga locale) a envoyer aux écoles
 - [ ] Communication locales (presse / écoles / fablab / french tech / gulliver)
 - [ ] Communication nationale (twitter / linuxfr / linuxmag / ML afpy / Agenda du libre / PING / reseau fablab)
 - [ ] Trouver les restaurants jeudi, vendredi et samedi du soir
 - [ ] Préparer affiche
-- [-] Captation vidéo voir avec l'asso des Telecom Bretagne [Alex]
+- [ ] Captation vidéo voir avec l'asso des Telecom Bretagne [Alex]
 
 
 ## 4 mois avant (Sur le mois de Juin)
