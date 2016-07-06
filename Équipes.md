@@ -43,4 +43,14 @@ Chaque soir:
   - Nom 6:
   - Nom 7:
   - Nom 8:
-
+- Aller chercher les croissants
+  - Jeudi:
+  - Vendredi:
+  - Samedi:
+  - Dimanche
+- Régisseur matériel (câbles/adaptateurs)
+  - Jeudi / Vendredi:
+  - Samedi / Dimanche:
+- Management des bénévoles, répartition des plannings et coaching
+  - Nom 1: Alexis
+  - Nom 2: 
