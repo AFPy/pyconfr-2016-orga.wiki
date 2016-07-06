@@ -26,10 +26,11 @@
 - [x] Écrire un texte de présentation commun [en review sur la liste]
 - [x] Appel à proposition de présentations et ateliers
 - [x] Ajouter un bouton pour les pré-inscriptions (demander la taille de tshirt) [Alex]
-- [ ] Appel à sponsors (ou pas ?)
+- [x] Appel à sponsors (ou pas ?)
 - [x] Appel à contribution (équipe orga locale) a envoyer aux écoles
 - [ ] Communication locales (presse / écoles / fablab / french tech / gulliver)
-- [ ] Communication nationale (twitter / linuxfr / linuxmag / ML afpy / Agenda du libre / PING / reseau fablab)
+- [x] Communication nationale (twitter / linuxfr / ML afpy)
+- [ ] Communication nationale (linux mag / Agenda du libre / PING / reseau fablab)
 - [ ] Trouver les restaurants jeudi, vendredi et samedi du soir
 - [ ] Préparer affiche
 - [ ] Captation vidéo voir avec l'asso des Telecom Bretagne [Alex]
