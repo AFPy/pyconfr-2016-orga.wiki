@@ -21,34 +21,31 @@
 
 ## Début Juin
 
-- [ ] Devis gardiennage [Alex]
 - [x] Publier le site le 10 juin [Yann et Rémy]
 - [x] Écrire un texte de présentation commun [en review sur la liste]
 - [x] Appel à proposition de présentations et ateliers
 - [x] Ajouter un bouton pour les pré-inscriptions (demander la taille de tshirt) [Alex]
 - [x] Appel à sponsors (ou pas ?)
 - [x] Appel à contribution (équipe orga locale) a envoyer aux écoles
-- [ ] Communication locales (presse / écoles / fablab / french tech / gulliver)
 - [x] Communication nationale (twitter / linuxfr / ML afpy)
-- [ ] Communication nationale (linux mag / Agenda du libre / PING / reseau fablab)
-- [ ] Trouver les restaurants jeudi, vendredi et samedi du soir
-- [ ] Préparer affiche
-- [ ] Captation vidéo voir avec l'asso des Telecom Bretagne [Alex]
-
-
-## 4 mois avant (Sur le mois de Juin)
-
-- [ ] Determiner les équipes utiles
-- [ ] Statuer sur les goodies (idées: tshirt et sacs en tissus)
-- [ ] Prendre RDV avec les asso locales d'étudiants
-- [ ] Trouver un partenariat pour la captation vidéo des 3 salles
-- [ ] Réserver les restaurants jeudi, vendredi et samedi du soir
-- [ ] Réserver les bars du jeudi, vendredi et samedi soir
-- [ ] Lister les hôtels et les contacter
+- [x] Trouver les restaurants jeudi, vendredi et samedi du soir
+- [x] Déterminer les équipes utiles
+- [x] Statuer sur les goodies (idées: tshirt sérigraphiés)
 - [x] Recenser les modes de transports
 
-## Mi Juillet
+## Début Juillet
 
+- [ ] Devis gardiennage [Alex]
+- [ ] Préparer affiche
+- [ ] Communication locales (presse / écoles / fablab / french tech / gulliver)
+- [ ] Communication nationale (linux mag / Agenda du libre / PING / reseau fablab)
+- [ ] Trouver un partenariat pour la captation vidéo des 3 salles
+- [ ] Captation vidéo voir avec l'asso des Telecom Bretagne [Geb]
+- [ ] Prendre RDV avec les asso locales d'étudiants
+- [ ] Réserver les restaurants jeudi, vendredi et samedi du soir
+- [ ] Réserver les bars du jeudi, vendredi et samedi soir
+- [ ] Contacter les hôtels
+- [ ] Partenariat Mairie (Stand SNCF, Ticket bus, barnum) [Geb]
 - [ ] Refaire un coup de comm sur les ML
 
 ## Fin Juillet
