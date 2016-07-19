@@ -10,7 +10,7 @@ _Durant toute la journée:_
   - Nom 2:
 - Volant.e.s: Personnes qui s'occupent des urgences
   - Nom 1: Rémy
-  - Nom 2:
+  - Nom 2: Alexis 
 - Photo: Personne mobile qui prend des photos de l'événement ?
   - Nom: 
 - T-shirts: Personnes tournant durant toute la journée sur le stand de sérigraphie
