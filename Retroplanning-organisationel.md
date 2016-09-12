@@ -35,25 +35,25 @@
 
 ## Début Juillet
 
-- [ ] Devis gardiennage [Alex]
+- [x] Devis gardiennage [Alex]
 - [ ] Préparer affiche
-- [ ] Communication locales (presse / écoles / fablab / french tech / gulliver)
-- [ ] Communication nationale (linux mag / Agenda du libre / PING / reseau fablab)
+- [x] Communication locales (presse / écoles / fablab / french tech / gulliver)
+- [x] Communication nationale (linux mag / Agenda du libre / PING / reseau fablab)
 - [ ] Trouver un partenariat pour la captation vidéo des 3 salles
-- [ ] Captation vidéo voir avec l'asso des Telecom Bretagne [Geb]
+- [x] Captation vidéo voir avec l'asso des Telecom Bretagne [Geb]
 - [ ] Prendre RDV avec les asso locales d'étudiants
 - [ ] Réserver les restaurants jeudi, vendredi et samedi du soir
 - [ ] Réserver les bars du jeudi, vendredi et samedi soir
 - [ ] Contacter les hôtels
-- [ ] Partenariat Mairie (Stand SNCF, Ticket bus, barnum) [Geb]
+- [x] Partenariat Mairie (Stand SNCF, Ticket bus, barnum) [Geb]
 - [ ] Refaire un coup de comm sur les ML
 
 ## Fin Juillet
 
-- [ ] Fixer le programme
-- [ ] Contacter tous les conférenciers
-- [ ] Annoncer le programme
-- [ ] Lancer les pré-inscriptions
+- [x] Fixer le programme
+- [x] Contacter tous les conférenciers
+- [x] Annoncer le programme
+- [x] Lancer les pré-inscriptions
 
 ## 2 mois avant (Sur le mois d'Aout)
 
@@ -61,7 +61,7 @@
 - [ ] Essayer le wifi
 - [ ] Imprimer les affiches et les poser (commerces / écoles)
 - [ ] Nommer les responsables de salles.
-- [ ] Contacter tous les conférenciers pour etre sur qu'ils viennent
+- [x] Contacter tous les conférenciers pour etre sur qu'ils viennent
 
 ## 1 mois avant (Sur le mois de septembre)
 
