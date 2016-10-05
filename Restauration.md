@@ -33,7 +33,7 @@ Note la plupart des camions peuvent servir plus de 100 personnes, donc si on a m
 
 Pour le samedi soir, on choisit de reserver une 12aine de restos, et préparer un tableau et des crayons à mettre dans le hall central.
 
-- Le Q de poule (rotisserie) — entre TNB et république
+- [Le Q de poule](https://www.google.de/maps/place/Le+Q+de+poule/@48.1086507,-1.6792691,17z/data=!3m1!4b1!4m5!3m4!1s0x480ede35266400d5:0x49fe3e4c6814dbbd!8m2!3d48.1086471!4d-1.6770751?hl=fr) (rotisserie) — entre TNB et république —  +33 2 99 79 05 91
 - "A table" en breton (Creperie), rue vasselot
 - La sarrazine (Creperie) rue st georges
 - La casa pepe (Pizzeria) rue st georges
