@@ -37,7 +37,7 @@ Pour le samedi soir, on choisit de reserver une 12aine de restos, et préparer u
 - "A table" en breton (Creperie), rue vasselot
 - [La sarrazine](https://www.google.de/maps/place/La+Sarrasine/@48.1119706,-1.6779932,17z/data=!3m1!4b1!4m5!3m4!1s0x480ede35ec07715b:0x2e078efd67ffdaa6!8m2!3d48.111967!4d-1.6757992?hl=fr) (Creperie) rue st georges — +33 2 99 38 87 54
 - La casa pepe (Pizzeria) rue st georges — +33 2 99 38 99 55
-- Le café des bains (cuisine classique, française pas trop tradi) rue st george — +33 2 23 20 35 64 - Réservé pour 20 personnes
+- [Le café des bains](https://www.google.de/maps/place/Le+caf%C3%A9+des+bains/@48.1118572,-1.6778174,17z/data=!3m1!4b1!4m5!3m4!1s0x480ede35ec1a2131:0xdbfc45fb707e431b!8m2!3d48.1118572!4d-1.6756287) (cuisine classique, française pas trop tradi) rue st george — +33 2 23 20 35 64 - Réservé pour 20 personnes
 - La mie mobile (brasserie française) Bd villebois mareuil
 - Le coucou rennais (rue d'Antrain) — +33 9 73 14 88 72
 - [Ker Soazig](http://www.kersoazig.fr/nous-trouver/rennes) (Creperie) CDG — +33 2 99 35 82 20
