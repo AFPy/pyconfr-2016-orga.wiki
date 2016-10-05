@@ -36,8 +36,8 @@ Pour le samedi soir, on choisit de reserver une 12aine de restos, et préparer u
 - [Le Q de poule](https://www.google.de/maps/place/Le+Q+de+poule/@48.1086507,-1.6792691,17z/data=!3m1!4b1!4m5!3m4!1s0x480ede35266400d5:0x49fe3e4c6814dbbd!8m2!3d48.1086471!4d-1.6770751?hl=fr) (rotisserie) — entre TNB et république —  +33 2 99 79 05 91
 - "A table" en breton (Creperie), rue vasselot
 - [La sarrazine](https://www.google.de/maps/place/La+Sarrasine/@48.1119706,-1.6779932,17z/data=!3m1!4b1!4m5!3m4!1s0x480ede35ec07715b:0x2e078efd67ffdaa6!8m2!3d48.111967!4d-1.6757992?hl=fr) (Creperie) rue st georges — +33 2 99 38 87 54
-- La casa pepe (Pizzeria) rue st georges
-- Le café des bains (cuisine classique, française pas trop tradi) rue st george
+- La casa pepe (Pizzeria) rue st georges — +33 2 99 38 99 55
+- Le café des bains (cuisine classique, française pas trop tradi) rue st george — +33 2 23 20 35 64
 - La mie mobile (brasserie française) Bd villebois mareuil
 - Le coucou rennais (rue d'Antrain)
 - Ker Soazig (Creperie) CDG
