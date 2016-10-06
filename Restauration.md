@@ -40,5 +40,5 @@ Pour le samedi soir, on choisit de reserver une 12aine de restos, et préparer u
 - [Le café des bains](https://www.google.de/maps/place/Le+caf%C3%A9+des+bains/@48.1118572,-1.6778174,17z/data=!3m1!4b1!4m5!3m4!1s0x480ede35ec1a2131:0xdbfc45fb707e431b!8m2!3d48.1118572!4d-1.6756287) (cuisine classique, française pas trop tradi) rue st george — +33 2 23 20 35 64 - Réservé pour 20 personnes
 - La mie mobile (brasserie française) Bd villebois mareuil
 - Le coucou rennais (rue d'Antrain) — +33 9 73 14 88 72 — Réservé pour 20 personnes
-- [Ker Soazig](http://www.kersoazig.fr/nous-trouver/rennes) (Creperie) CDG — +33 2 99 35 82 20
-- [Le Del Arte](http://www.delarte.fr/restaurant-italien-pizzeria-rennes-cinemas-gaumont.html) (Pizzeria) CDG — +33 2 99 35 85 00
+- [Ker Soazig](http://www.kersoazig.fr/nous-trouver/rennes) (Creperie) CDG — +33 2 99 35 82 20 — Réservé pour 20 personnes
+- [Le Del Arte](http://www.delarte.fr/restaurant-italien-pizzeria-rennes-cinemas-gaumont.html) (Pizzeria) CDG — +33 2 99 35 85 00 ­— Réservé pour 20 personnes
